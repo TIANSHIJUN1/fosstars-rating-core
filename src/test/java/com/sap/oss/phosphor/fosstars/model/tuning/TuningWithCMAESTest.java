@@ -1,9 +1,9 @@
 package com.sap.oss.phosphor.fosstars.model.tuning;
 
-import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.NUMBER_OF_COMMITS_LAST_MONTH_EXAMPLE;
-import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.NUMBER_OF_CONTRIBUTORS_LAST_MONTH_EXAMPLE;
-import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.SECURITY_REVIEW_DONE_EXAMPLE;
-import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.STATIC_CODE_ANALYSIS_DONE_EXAMPLE;
+import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.NUMBER_OF_COMMITS_L>
+import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.NUMBER_OF_CONTRIBUT>
+import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.SECURITY_REVIEW_DON>
+import static com.sap.oss.phosphor.fosstars.model.feature.example.ExampleFeatures.STATIC_CODE_ANALYSI>
 import static com.sap.oss.phosphor.fosstars.model.qa.TestVectorBuilder.newTestVector;
 import static org.junit.Assert.assertNotNull;
 
@@ -15,6 +15,7 @@ import com.sap.oss.phosphor.fosstars.model.score.example.SecurityScoreExample;
 import org.junit.Test;
 
 public class TuningWithCMAESTest {
+
 
   private static final TestVectors SIMPLE_TEST_VECTORS = new TestVectors(
 
@@ -52,6 +53,7 @@ public class TuningWithCMAESTest {
   @Test
   public void testWithSimpleTestVectors() throws Exception {
     SecurityScoreExample score = new SecurityScoreExample();
+    new java.util.Random(42);
 
     ScoreVerification verification = new ScoreVerification(score, SIMPLE_TEST_VECTORS);
     assertNotNull(verification);
